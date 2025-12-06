@@ -15,5 +15,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "app/_layout.js", "app/index.js", "redux/movieAction.js", "redux/movieReducer.js", "redux/store.js"  ]
 }
