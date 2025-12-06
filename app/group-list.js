@@ -117,7 +117,7 @@ const getInitials = (name) => name ? name.split(' ').pop().charAt(0).toUpperCase
 
 const styles = StyleSheet.create({
   // ... Styles cũ giữ nguyên
-  container: { flex: 1, backgroundColor: '#0F172A' },
+  container: { flex: 1, backgroundColor: '#0F172A' , paddingTop: Platform.OS === 'android' ? StatusBar.currentHeight + 10 : 0},
   content: { flex: 1, padding: 24, justifyContent: 'center' },
   backButton: { position: 'absolute', top: 20, left: 20, zIndex: 10, width: 40, height: 40, backgroundColor: '#1E293B', borderRadius: 20, justifyContent: 'center', alignItems: 'center', borderWidth: 1, borderColor: '#334155' },
   headerSection: { alignItems: 'center', marginBottom: 30 },
